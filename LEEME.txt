@@ -1,0 +1,50 @@
+ALMERILEX — WEB LISTA PARA GITHUB Y VERCEL
+
+Incluye la última versión: HOME compacta, seis servicios con el mismo peso visual,
+paneles superpuestos y contacto por WhatsApp al +34 634 456 777.
+
+ARCHIVOS
+index.html: página y contenido de los seis servicios.
+style.css: diseño adaptable a móvil, tablet y ordenador.
+app.js: apertura/cierre de paneles y navegación.
+assets/identidad.png: imagen original de la marca.
+vercel.json: configuración para publicar archivos estáticos sin instalación ni compilación.
+LEEME.txt: estas instrucciones; no es necesario subirlo.
+
+PUBLICAR EN TU PROYECTO EXISTENTE
+1. Descomprime el ZIP en tu ordenador.
+2. Abre el repositorio DavidSBC/almerilex-proximamente en GitHub.
+3. Como copia de la versión anterior puedes descargarla con Code > Download ZIP.
+4. Selecciona la rama que Vercel utiliza para producción (habitualmente main).
+5. En la raíz del repositorio, pulsa Add file > Upload files.
+6. Arrastra index.html, style.css, app.js, vercel.json y la carpeta assets completa.
+   Sube el contenido extraído, no el ZIP ni una carpeta contenedora adicional.
+   Los archivos con el mismo nombre sustituyen a los anteriores.
+7. Pulsa Commit changes y confirma el cambio. Si la rama está protegida,
+   crea una rama y una pull request, y fusiónala cuando estés listo para publicar.
+8. En Vercel, abre almerilex-proximamente > Deployments y comprueba que el
+   despliegue correspondiente al cambio termina en Ready y es de producción.
+9. Abre el dominio y comprueba el logo, los seis servicios y los enlaces de WhatsApp.
+
+CONFIGURACIÓN DE VERCEL
+El archivo vercel.json configura Framework: Other, sin Build Command,
+sin Install Command y Output Directory: . (la raíz del proyecto).
+Root Directory debe apuntar a la carpeta donde subes index.html y vercel.json;
+si los subes a la raíz del repositorio, deja Root Directory vacío.
+No se necesitan Node.js, Python, WordPress, base de datos ni variables secretas
+para ejecutar esta web.
+
+DOMINIO
+Si almerilex.es ya está vinculado a este mismo proyecto de Vercel, la nueva
+publicación usará ese dominio. No necesitas modificar los DNS ni el correo en Arsys.
+No se ha cambiado tu proyecto de Vercel desde aquí: la publicación se hará cuando
+subas y confirmes los archivos en la rama de producción.
+
+REVISAR ANTES DE PUBLICAR (OPCIONAL)
+Puedes subir los archivos a una rama nueva y revisar la URL Preview que genere
+Vercel. Al fusionar esa rama con la de producción, se actualizará la web principal.
+
+REFERENCIAS OFICIALES
+https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+https://vercel.com/docs/git
+https://vercel.com/docs/project-configuration/vercel-json
